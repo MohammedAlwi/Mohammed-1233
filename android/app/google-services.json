@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746546410286",
+    "project_id": "mohammed-alwi-1233",
+    "storage_bucket": "mohammed-alwi-1233.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746546410286:android:596730ddc4e5d90029c0bf",
+        "android_client_info": {
+          "package_name": "com.example.mohammed_alwi_1233"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSygR61gAOrtMHIHZuN-fAPjgaf0N61Ec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
